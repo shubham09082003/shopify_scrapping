@@ -1,0 +1,8 @@
+node_modules/
+download_links.csv
+download_links.json
+cookies.json
+debug_*.html
+debug_*.png
+*.png
+.env
